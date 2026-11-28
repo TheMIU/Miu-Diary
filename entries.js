@@ -8,6 +8,132 @@ const tagGroups = {
 
 const entries = [
     {
+        path: "img/2026/11/2026_11_28_2.webp",
+        date: "2026-11-28",
+        tags: ["Yoo Game Art", "Codex", "Web Dev", "Game Assets"],
+        notes: "",
+        links: ["https://yoogameart.github.io/"]
+    },
+    {
+        path: "img/2026/11/2026_11_28_1.webp",
+        date: "2026-11-28",
+        tags: ["YouTube"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_27_1.webp",
+        date: "2026-11-27",
+        tags: ["Godot", "Bus Game", "Game Dev"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_26_2.webp",
+        date: "2026-11-26",
+        tags: ["Life"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_26_1.webp",
+        date: "2026-11-26",
+        tags: ["Run"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_24_1.webp",
+        date: "2026-11-24",
+        tags: ["M Entertainment", "Film", "Series"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_23_10.webp",
+        date: "2026-11-23",
+        tags: ["Books"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_23_9.webp",
+        date: "2026-11-23",
+        tags: ["Life"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_23_8.webp",
+        date: "2026-11-23",
+        tags: ["Life"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_23_7.webp",
+        date: "2026-11-23",
+        tags: ["Life"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_23_6.webp",
+        date: "2026-11-23",
+        tags: ["Life"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_23_5.webp",
+        date: "2026-11-23",
+        tags: ["Life"],
+        notes: "",
+        links: ["https://drive.google.com/drive/folders/1Z2TlnOymfH5v_PMvOgeFd8I__RvCin5P?usp=sharing"]
+    },
+    {
+        path: "img/2026/11/2026_11_23_4.webp",
+        date: "2026-11-23",
+        tags: ["Life"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_23_3.webp",
+        date: "2026-11-23",
+        tags: ["Miu Plays"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_23_2.webp",
+        date: "2026-11-23",
+        tags: ["Game Dev", "Game ideas"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_23_1.webp",
+        date: "2026-11-23",
+        tags: ["Run For Coffee", "RFC", "Run"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_20_2.webp",
+        date: "2026-11-20",
+        tags: ["M Entertainment", "Film"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_20_1.webp",
+        date: "2026-11-20",
+        tags: ["Claude", "Ai"],
+        notes: "",
+        links: []
+    },
+    {
         path: "img/2026/11/2026_11_18_1.webp",
         date: "2026-11-18",
         tags: ["Run"],
