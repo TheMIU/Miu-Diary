@@ -8,6 +8,104 @@ const tagGroups = {
 
 const entries = [
     {
+        path: "img/2026/12/2026_12_09_2.webp",
+        date: "2026-12-09",
+        tags: ["Games", "Miu Plays"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/12/2026_12_09_1.webp",
+        date: "2026-12-09",
+        tags: ["Art"],
+        notes: "",
+        links: ["https://www.instagram.com/medibangofficial/"]
+    },
+    {
+        path: "img/2026/12/2026_12_08_1.webp",
+        date: "2026-12-08",
+        tags: ["ChatGPT", "Ai", "Codex"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/12/2026_12_07_1.webp",
+        date: "2026-12-07",
+        tags: ["Life", "Game Dev"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/12/2026_12_05_2.webp",
+        date: "2026-12-05",
+        tags: ["Life"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/12/2026_12_05_1.webp",
+        date: "2026-12-05",
+        tags: ["Life"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/12/2026_12_03_1.webp",
+        date: "2026-12-03",
+        tags: ["Film"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/12/2026_12_02_3.webp",
+        date: "2026-12-02",
+        tags: ["Miu Plays", "Web Dev"],
+        notes: "",
+        links: ["https://miuplays.github.io/"]
+    },
+    {
+        path: "img/2026/12/2026_12_02_2.webp",
+        date: "2026-12-02",
+        tags: ["Life"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/12/2026_12_02_1.webp",
+        date: "2026-12-02",
+        tags: ["Run"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_30_1.webp",
+        date: "2026-11-30",
+        tags: ["Godot Sinhala", "YouTube"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_29_1.webp",
+        date: "2026-11-29",
+        tags: ["Run For Coffee", "Run"],
+        notes: "",
+        links: []
+    },
+    {
+        path: "img/2026/11/2026_11_28_4.webp",
+        date: "2026-11-28",
+        tags: ["M Entertainment", "Film"],
+        notes: "",
+        links: ["https://themiu.github.io/My-Film-Diary/index.html"]
+    },
+    {
+        path: "img/2026/11/2026_11_28_3.webp",
+        date: "2026-11-28",
+        tags: ["3d", "Ai", "3d modeling"],
+        notes: "",
+        links: ["https://hy3d.tencent.ai/"]
+    },
+    {
         path: "img/2026/11/2026_11_28_2.webp",
         date: "2026-11-28",
         tags: ["Yoo Game Art", "Codex", "Web Dev", "Game Assets"],
